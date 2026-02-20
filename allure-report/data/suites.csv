@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","181380","Google Search and OrangeHRM Form Submission","chromium","2026-01-30","passed","2026-01-30","OrangeHRM Contact Sales Flow","enhanced.spec.ts","",""
+"","219890","Google Search and OrangeHRM Form Submission","chromium","2026-02-02","passed","2026-02-02","OrangeHRM Contact Sales Flow","navigation.spec.ts","",""

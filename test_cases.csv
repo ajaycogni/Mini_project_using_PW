@@ -1,0 +1,16 @@
+Step No.,Action,Details to Perform,Expected Result
+1,Launch the Browser,Open Chrome / Edge / Firefox,Browser opens and shows a new tab
+2,Enter URL,Type https://google.com in the address bar and press Enter,Google homepage loads
+3,"Search for ""Orange HRM demo""",Click search box -> Type text -> Press Enter,Search results for "Orange HRM demo" are displayed
+4,Click Back Button,Click browser Back arrow,Returns to Google homepage
+5,Click Forward Button,Click browser Forward arrow,Returns to "Orange HRM demo" search results page
+6,Navigate to OrangeHRM,Enter https://www.orangehrm.com/ in address bar -> Press Enter,OrangeHRM official site loads
+7,Click "CONTACT SALES",Click Contact Sales from navigation menu,Contact Sales form page opens
+8,Fill Contact Sales Form,"Enter: Name: Vikram Rathode; Phone: 1234567890; Job Title: Fresher; Country: India; Employees: 11–50; Email: rathodeitsolutions.test@test.com; Message: (blank)","All fields accept input, message stays empty"
+9,Select reCAPTCHA,Click "I am not a robot" checkbox,Checkbox verifies
+10,Submit Form (1st Attempt),Click Submit,Form validation error OR successful submit
+11,Take Screenshot,Capture screen via PrtSc / Win+Shift+S / browser tool,Screenshot saved successfully
+12,Enter Message,Type: "Requesting demo session",Message field accepts text
+13,Verify reCAPTCHA & Submit,Select reCAPTCHA again -> Click Submit,Form submitted successfully -> Thank you/confirmation page shown
+14,Close Current Tab,Close the current browser tab,Browser returns to previous tab
+15,Close Browser,Close full browser window,Browser closes without errors
